@@ -1,0 +1,1 @@
+meskipun masih tidak bisa berjalan lagi tapi Pastikan paket pdf2image dan pillow sudah terpasang (pip install pdf2image pillow), serta Poppler sudah terinstal di sistem Anda karena pdf2image membutuhkannya untuk merender halaman PDF
