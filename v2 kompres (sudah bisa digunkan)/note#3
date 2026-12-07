@@ -1,0 +1,29 @@
+##  PENJELASAN FITUR SERTA CARA MENGATASI MASALAHNYA DAN CARA MENGUNAKANYA!  ##
+
+############  FITUR  ############
+1. Alur satu layar & folder otomatis: Pengguna dapat    melihat nama serta ukuran file sebelum memulai. Folder penyimpanan otomatis diarahkan ke folder asal file (dengan tombol Ubah jika ingin dipindahkan), sehingga tidak ada lagi jendela popup yang muncul bertumpuk.
+2. Preset tingkat kompresi: Menyediakan pilihan Tinggi (ukuran terkecil), Sedang (seimbang), dan Rendah (kualitas tajam) sebagai pengganti pengaturan angka DPI dan kualitas JPEG.
+3. Anti-macet (background thread): Proses kompresi berjalan di thread terpisah dengan indikator progress bar dan status halaman, sehingga jendela aplikasi tidak membeku (Not Responding) saat memproses PDF berukuran besar.
+4. Info penghematan & tombol buka folder: Menampilkan persentase pengurangan ukuran secara langsung beserta tombol Buka Folder Hasil setelah selesai.
+
+############  MENGATASI MASALAH  ############
+kalau muncul popup "Eror" terus tulisanaya "terjadi kesalahan: poppler belum terinstal atau belum masuk ke PATH sistem, Instal poppler terlebih dulu agar PDF dapat di proses" 
+cara tercepat mengatasinya adalah dengen Instal pustaka PyMuPDF melalui Terminal / Command Prompt.
+Buka Command Prompt (atau terminal di editor kode Anda), lalu jalankan perintah berikut:
+
+pip install pymupdf
+
+untuk Verifikasi: Tunggu hingga muncul tulisan Successfully installed PyMuPDF-... pada layar terminal.
+
+############  CARA MENGUNAKAN KODENYA  ############
+1. masuk ke notepad, vscode atau aplikasi coding lainya juga bisa, terus copy code yg ada di folder "V2 kompres" yg sudah aku bagikan ini, lalu pastekan salinan code yg sudah kaliyan copy itu ke notepad atau vscode teru save AS aja ke folder dokumen kailan atau kalian pindah terserah juga bisa, dan nama filenya itu:
+
+ pdf_compressor_gui.py
+ 
+ seperti yg ada di codenya yg paling atas yg ada hastagnya (#) itu lalu enter saja.
+
+unuk menjalankan codenya adalah dengan mengunakan cmd terus ketik ini:
+
+python pdf_compressor_gui.py
+
+pastika nama file codenya sudah benar lalu tinggal tekan enter, kalo sudah benar semua nanti akan muncul sebuah popup untuk menjaklankan kompres PDFnya.
